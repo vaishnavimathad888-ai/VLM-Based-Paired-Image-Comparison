@@ -1,0 +1,220 @@
+# ============================================================
+# INSTALL
+# ============================================================
+
+# pip install open_clip_torch torch pillow tifffile pandas
+
+# ============================================================
+# IMPORTS
+# ============================================================
+
+import os
+import re
+import gc
+
+import torch
+import open_clip
+
+import pandas as pd
+
+from PIL import Image
+import tifffile
+
+# ============================================================
+# CPU ONLY
+# ============================================================
+
+device = "cpu"
+
+# ============================================================
+# LOAD SMALL CLIP
+# ============================================================
+
+model, _, preprocess = open_clip.create_model_and_transforms(
+    "RN50",
+    pretrained="openai"
+)
+
+tokenizer = open_clip.get_tokenizer("RN50")
+
+model.eval()
+model = model.to(device)
+
+# ============================================================
+# PATH
+# ============================================================
+
+INPUT_FOLDER = r"C:\Users\srush\Downloads\tractor_retouched"
+
+# ============================================================
+# LOAD FILES
+# ============================================================
+
+files = [
+    f for f in os.listdir(INPUT_FOLDER)
+    if f.lower().endswith(
+        (".tif", ".tiff", ".png", ".jpg", ".jpeg")
+    )
+]
+
+# ============================================================
+# SORT
+# ============================================================
+
+files = sorted(
+    files,
+    key=lambda x: int(
+        re.findall(r"filtered_(\d+)", x)[0]
+    )
+)
+
+files = files[:10]
+
+print("TOTAL:", len(files))
+
+# ============================================================
+# TEXT PROMPTS
+# ============================================================
+
+prompts = [
+    "a sharp clear image",
+    "a blurry image"
+]
+
+with torch.no_grad():
+
+    text_tokens = tokenizer(prompts).to(device)
+
+    text_features = model.encode_text(text_tokens)
+
+    text_features /= text_features.norm(
+        dim=-1,
+        keepdim=True
+    )
+
+# ============================================================
+# SCORE FUNCTION
+# ============================================================
+
+def clip_score(filename):
+
+    path = os.path.join(INPUT_FOLDER, filename)
+
+    try:
+
+        # TIFF
+        if filename.lower().endswith((".tif", ".tiff")):
+
+            arr = tifffile.imread(path)
+
+            # HUGE FIX
+            if arr.ndim == 2:
+
+                image = Image.fromarray(arr)
+
+            else:
+
+                image = Image.fromarray(arr[:, :, :3])
+
+        else:
+
+            image = Image.open(path)
+
+        image = image.convert("RGB")
+
+        # SMALL SIZE
+        image = image.resize((128, 128))
+
+        image_input = preprocess(image).unsqueeze(0).to(device)
+
+        with torch.no_grad():
+
+            image_features = model.encode_image(image_input)
+
+            image_features /= image_features.norm(
+                dim=-1,
+                keepdim=True
+            )
+
+            similarity = image_features @ text_features.T
+
+        sharp = similarity[0][0].item()
+
+        blur = similarity[0][1].item()
+
+        score = sharp - blur
+
+        # CLEAN MEMORY
+        del image_input
+        del image_features
+        image.close()
+
+        gc.collect()
+
+        return score
+
+    except Exception as e:
+
+        print("ERROR:", filename, e)
+
+        return -999
+
+# ============================================================
+# COMPARE
+# ============================================================
+
+results = []
+
+for i in range(len(files)):
+
+    for j in range(i + 1, len(files)):
+
+        a = files[i]
+        b = files[j]
+
+        print("\n====================")
+
+        print("A:", a)
+        print("B:", b)
+
+        score_a = clip_score(a)
+
+        score_b = clip_score(b)
+
+        if score_a > score_b:
+
+            winner = "A"
+
+        else:
+
+            winner = "B"
+
+        print("Score A:", round(score_a, 4))
+        print("Score B:", round(score_b, 4))
+
+        print("Winner:", winner)
+
+        results.append({
+
+            "Image_A": a,
+            "Image_B": b,
+
+            "Score_A": score_a,
+            "Score_B": score_b,
+
+            "Winner": winner
+
+        })
+
+# ============================================================
+# SAVE CSV
+# ============================================================
+
+df = pd.DataFrame(results)
+
+df.to_csv(
+    "clip_results.csv",
+    index=False
+)
+
+print("\nSaved: clip_results.csv")

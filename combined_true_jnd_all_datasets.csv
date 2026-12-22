@@ -1,0 +1,129 @@
+Dataset,Image,Anchor_Strength,True_JND_Scale
+Lily,LilyPond_filtered_0.tif,0,1.7299313592702925
+Lily,LilyPond_filtered_1.tif,1,1.7590423375631634
+Lily,LilyPond_filtered_2.tif,2,1.227472496306294
+Lily,LilyPond_filtered_3.tif,3,1.1657700660282762
+Lily,LilyPond_filtered_4.tif,4,1.0536510592751818
+Lily,LilyPond_filtered_5.tif,5,0.952729472995882
+Lily,LilyPond_filtered_6.tif,6,0.919009752771202
+Lily,LilyPond_filtered_7.tif,7,0.792196442532104
+Lily,LilyPond_filtered_8.tif,8,0.5722007202710533
+Lily,LilyPond_filtered_9.tif,9,0.5402575931322852
+Lily,LilyPond_filtered_10.tif,10,0.6224854333660016
+Lily,LilyPond_filtered_11.tif,11,0.3957702550664897
+Lily,LilyPond_filtered_12.tif,12,0.21770067235987578
+Lily,LilyPond_filtered_13.tif,13,0.17173805849031865
+Lily,LilyPond_filtered_14.tif,14,0.061697661731307196
+Lily,LilyPond_filtered_15.tif,15,0.0
+Restaurant,restaurant_retouch_filtered_0.tif,0,3.093085563436087
+Restaurant,restaurant_retouch_filtered_1.tif,1,2.585114217447728
+Restaurant,restaurant_retouch_filtered_2.tif,2,2.3829058525948317
+Restaurant,restaurant_retouch_filtered_3.tif,3,2.409993272765387
+Restaurant,restaurant_retouch_filtered_4.tif,4,2.0905860573529935
+Restaurant,restaurant_retouch_filtered_5.tif,5,1.880317773795583
+Restaurant,restaurant_retouch_filtered_6.tif,6,1.6075679576172996
+Restaurant,restaurant_retouch_filtered_7.tif,7,1.3223513728430225
+Restaurant,restaurant_retouch_filtered_8.tif,8,0.9284810722673311
+Restaurant,restaurant_retouch_filtered_9.tif,9,1.109079380437135
+Restaurant,restaurant_retouch_filtered_10.tif,10,0.9325576579402534
+Restaurant,restaurant_retouch_filtered_11.tif,11,0.7037920996350125
+Restaurant,restaurant_retouch_filtered_12.tif,12,0.4945659271765098
+Restaurant,restaurant_retouch_filtered_13.tif,13,0.3286873966053976
+Restaurant,restaurant_retouch_filtered_14.tif,14,0.22668217976444693
+Restaurant,restaurant_retouch_filtered_15.tif,15,0.0
+Memorial,MemorialArtGallery_filtered_0.tif,0,2.6543950140873145
+Memorial,MemorialArtGallery_filtered_1.tif,1,2.5505358885383886
+Memorial,MemorialArtGallery_filtered_2.tif,2,2.2618914766253546
+Memorial,MemorialArtGallery_filtered_3.tif,3,2.1165325015795777
+Memorial,MemorialArtGallery_filtered_4.tif,4,1.6555698054493724
+Memorial,MemorialArtGallery_filtered_5.tif,5,1.5432543273985246
+Memorial,MemorialArtGallery_filtered_6.tif,6,1.5774571616273763
+Memorial,MemorialArtGallery_filtered_7.tif,7,1.4081752815248945
+Memorial,MemorialArtGallery_filtered_8.tif,8,1.386545082093338
+Memorial,MemorialArtGallery_filtered_9.tif,9,1.1030560481502576
+Memorial,MemorialArtGallery_filtered_10.tif,10,0.8116020354580382
+Memorial,MemorialArtGallery_filtered_11.tif,11,0.9665581664409882
+Memorial,MemorialArtGallery_filtered_12.tif,12,0.7771550941512542
+Memorial,MemorialArtGallery_filtered_13.tif,13,0.5104006835403457
+Memorial,MemorialArtGallery_filtered_14.tif,14,0.2303075640846095
+Memorial,MemorialArtGallery_filtered_15.tif,15,0.0
+Mountain,mountain_retouch_filtered_0.tif,0,2.296377270897567
+Mountain,mountain_retouch_filtered_1.tif,1,1.979031361736828
+Mountain,mountain_retouch_filtered_2.tif,2,1.8846560908797492
+Mountain,mountain_retouch_filtered_3.tif,3,1.6109396977661086
+Mountain,mountain_retouch_filtered_4.tif,4,1.408821504321877
+Mountain,mountain_retouch_filtered_5.tif,5,1.457661990598867
+Mountain,mountain_retouch_filtered_6.tif,6,1.0335094037485826
+Mountain,mountain_retouch_filtered_7.tif,7,0.7712945500663045
+Mountain,mountain_retouch_filtered_8.tif,8,0.8553228087974541
+Mountain,mountain_retouch_filtered_9.tif,9,0.6525526078437861
+Mountain,mountain_retouch_filtered_10.tif,10,0.43498941106777156
+Mountain,mountain_retouch_filtered_11.tif,11,0.3183697003514747
+Mountain,mountain_retouch_filtered_12.tif,12,0.25848499231331856
+Mountain,mountain_retouch_filtered_13.tif,13,0.2710576271106139
+Mountain,mountain_retouch_filtered_14.tif,14,0.09400723955674661
+Mountain,mountain_retouch_filtered_15.tif,15,0.0
+No Parking,NoParking_filtered_0.tif,0,1.8972287256770448
+No Parking,NoParking_filtered_1.tif,1,1.630309453150943
+No Parking,NoParking_filtered_2.tif,2,1.4258533933375417
+No Parking,NoParking_filtered_3.tif,3,1.2113853541634783
+No Parking,NoParking_filtered_4.tif,4,1.5882857071438163
+No Parking,NoParking_filtered_5.tif,5,1.0880440156414148
+No Parking,NoParking_filtered_6.tif,6,0.9007405397512503
+No Parking,NoParking_filtered_7.tif,7,1.0296257792190768
+No Parking,NoParking_filtered_8.tif,8,1.0129241544219696
+No Parking,NoParking_filtered_9.tif,9,0.7887029215920699
+No Parking,NoParking_filtered_10.tif,10,0.6524975370195824
+No Parking,NoParking_filtered_11.tif,11,0.43769446508025145
+No Parking,NoParking_filtered_12.tif,12,0.5454326191206933
+No Parking,NoParking_filtered_13.tif,13,0.2036796050154256
+No Parking,NoParking_filtered_14.tif,14,0.0
+No Parking,NoParking_filtered_15.tif,15,0.0047285931823592975
+Portrait,Portrait_filtered_0.tif,0,1.9059728067690376
+Portrait,Portrait_filtered_1.tif,1,1.7728357389626517
+Portrait,Portrait_filtered_2.tif,2,1.470559035184356
+Portrait,Portrait_filtered_3.tif,3,1.4992762272246973
+Portrait,Portrait_filtered_4.tif,4,1.2839160877313054
+Portrait,Portrait_filtered_5.tif,5,1.2710945773093671
+Portrait,Portrait_filtered_6.tif,6,1.1339797886751224
+Portrait,Portrait_filtered_7.tif,7,1.0437566376545167
+Portrait,Portrait_filtered_8.tif,8,0.9261346849704833
+Portrait,Portrait_filtered_9.tif,9,0.9161110664670041
+Portrait,Portrait_filtered_10.tif,10,0.7996253211802321
+Portrait,Portrait_filtered_11.tif,11,0.5903688166839788
+Portrait,Portrait_filtered_12.tif,12,0.5163078472397309
+Portrait,Portrait_filtered_13.tif,13,0.19241631823163152
+Portrait,Portrait_filtered_14.tif,14,0.19531500453582962
+Portrait,Portrait_filtered_15.tif,15,0.0
+Bedroom,bedroom_filtered_0.tif,0,2.48213765512471
+Bedroom,bedroom_filtered_1.tif,1,2.1005612857976237
+Bedroom,bedroom_filtered_2.tif,2,1.9925013884663019
+Bedroom,bedroom_filtered_3.tif,3,1.8651397934878937
+Bedroom,bedroom_filtered_4.tif,4,1.908083026145681
+Bedroom,bedroom_filtered_5.tif,5,1.4757939005436784
+Bedroom,bedroom_filtered_6.tif,6,1.4434386164787354
+Bedroom,bedroom_filtered_7.tif,7,1.4400695238748047
+Bedroom,bedroom_filtered_8.tif,8,1.3115743879964497
+Bedroom,bedroom_filtered_9.tif,9,0.8885580085434261
+Bedroom,bedroom_filtered_10.tif,10,0.9692217707086346
+Bedroom,bedroom_filtered_11.tif,11,0.5277460560982778
+Bedroom,bedroom_filtered_12.tif,12,0.7249003320969688
+Bedroom,bedroom_filtered_13.tif,13,0.46473108987370926
+Bedroom,bedroom_filtered_14.tif,14,0.41344129580498945
+Bedroom,bedroom_filtered_15.tif,15,0.0
+Sunflower,Sunflower_filtered_0.tif,0,2.9452153391782687
+Sunflower,Sunflower_filtered_1.tif,1,2.436334589128153
+Sunflower,Sunflower_filtered_2.tif,2,1.9873752566504466
+Sunflower,Sunflower_filtered_3.tif,3,1.8489963221285002
+Sunflower,Sunflower_filtered_4.tif,4,1.3502541007769817
+Sunflower,Sunflower_filtered_5.tif,5,1.3342304806681382
+Sunflower,Sunflower_filtered_6.tif,6,1.3855979109498053
+Sunflower,Sunflower_filtered_7.tif,7,0.9659801124814407
+Sunflower,Sunflower_filtered_8.tif,8,0.9728896906572833
+Sunflower,Sunflower_filtered_9.tif,9,0.8037027505101769
+Sunflower,Sunflower_filtered_10.tif,10,0.7469347492969716
+Sunflower,Sunflower_filtered_11.tif,11,0.7132575647007775
+Sunflower,Sunflower_filtered_12.tif,12,0.5962477503950093
+Sunflower,Sunflower_filtered_13.tif,13,0.290601781504062
+Sunflower,Sunflower_filtered_14.tif,14,0.0
+Sunflower,Sunflower_filtered_15.tif,15,0.10702715081711323
